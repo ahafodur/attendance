@@ -1,0 +1,8 @@
+{
+  "name": "DUR AHAFO Attendance App",
+  "description": "A professional corporate attendance system with GPS geofencing and facial recognition verification.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
